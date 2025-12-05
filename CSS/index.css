@@ -167,7 +167,7 @@ nav .mainMenu .closeMenu {
     transition: 0.5s ease;
     background-color: #9ca1a7;
 } 
-
+/* 
 .homepage-main::after,
 .homepage-main::before {
     position: absolute;
@@ -187,7 +187,7 @@ nav .mainMenu .closeMenu {
 .homepage-main::after {
     left: 50%;
     transform: skew(0, -20deg);
-} 
+}  */
 
 .home {
     width: 100%;
